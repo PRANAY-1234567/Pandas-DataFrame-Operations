@@ -143,4 +143,3 @@ python main.py
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-[LinkedIn](https://www.linkedin.com/in/pranayjadhao)
