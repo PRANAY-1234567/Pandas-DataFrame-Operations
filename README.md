@@ -142,4 +142,3 @@ python main.py
 **Pranay Vishwanath Jadhao**
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
-
